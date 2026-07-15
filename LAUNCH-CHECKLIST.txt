@@ -1,0 +1,42 @@
+=========================================================
+  LAUNCH CHECKLIST — True Seal Roofing
+  by BizzBooster
+=========================================================
+
+STEP 1 — CREATE THE REPO
+  - github.com -> "+" -> New repository
+  - Name: trueseal-roofing  |  Public  |  do NOT initialize
+  - Create repository
+
+STEP 2 — UPLOAD (index.html + README.md + the images FOLDER)
+  - Click "uploading an existing file"
+  - Drag in: index.html, README.md, and the whole `images` folder
+  - index.html must sit in the ROOT, images/ beside it
+  - Commit changes
+
+STEP 3 — TURN ON PAGES
+  - Settings -> Pages
+  - Source: Deploy from a branch
+  - Branch: main   Folder: / (root)  -> Save
+
+STEP 4 — GET YOUR LINK (~1-2 min)
+  - https://YOUR_USERNAME.github.io/trueseal-roofing/
+
+STEP 5 — POST-LAUNCH TESTS (do on your PHONE)
+  - Hero photo loads and is NOT washed out
+  - Click each of the 6 roof layers -> panel updates
+  - Tap "Free Quote" -> popup shows Call + Facebook
+  - Tap Call -> dials 613-362-8189
+  - Tap Facebook -> opens his page
+  - Tap a gallery photo -> lightbox opens
+  - Tap the ☰ menu
+  - If photos are broken -> the images folder didn't land in the root
+
+STEP 6 — HAND OFF
+  - Send Chris the live link.
+  - TELL HIM: he has ZERO Google reviews ("Be the first to review").
+    Getting 3-5 reviews is the single highest-value thing he can do.
+    Send them to Claude and they go on the site.
+  - His old site (truesealroofing.ca) can point here, or he can
+    move the domain to this site later.
+=========================================================
